@@ -1,0 +1,24 @@
+.admin-grid table {
+  width: 100%;
+}
+
+.admin-grid td {
+  overflow-wrap: anywhere;
+}
+
+.admin-grid td:has(.dropdown) {
+  white-space: nowrap;
+}
+
+[data-admin-table-error][hidden],
+[data-table-fallback][hidden] {
+  display: none !important;
+}
+
+#crud-modal .card {
+  box-shadow: none;
+}
+
+#crud-modal .card-footer {
+  padding-top: 1rem;
+}
